@@ -401,3 +401,4 @@
 /Users/kodak/Downloads/ASP.net Projects/ProductStoreMVC/bin/Debug/net10.0/tr/Microsoft.CodeAnalysis.Scripting.resources.dll
 /Users/kodak/Downloads/ASP.net Projects/ProductStoreMVC/bin/Debug/net10.0/zh-Hans/Microsoft.CodeAnalysis.Scripting.resources.dll
 /Users/kodak/Downloads/ASP.net Projects/ProductStoreMVC/bin/Debug/net10.0/zh-Hant/Microsoft.CodeAnalysis.Scripting.resources.dll
+/Users/kodak/Downloads/ASP.net Projects/ProductStoreMVC/obj/Debug/net10.0/ProductStoreMVC.sourcelink.json

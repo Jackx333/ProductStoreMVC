@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ProductStoreMVC")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+340f7f56fccd5823d9b35bd84dd82029694bf810")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+306414d3d2d5d52b16d7f4359dbd9914ba202d80")]
 [assembly: System.Reflection.AssemblyProductAttribute("ProductStoreMVC")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ProductStoreMVC")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
