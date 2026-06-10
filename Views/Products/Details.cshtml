@@ -1,0 +1,31 @@
+@model ProductStoreMVC.Models.Product
+
+<div class="container mt-5">
+
+    <div class="card mx-auto" style="width: 25rem;">
+
+        <img src="@Model.Image"
+             class="card-img-top"
+             height="300"
+             style="object-fit: cover;" />
+
+        <div class="card-body">
+
+            <h3>@Model.ProductName</h3>
+
+            <p>@Model.Description</p>
+
+            <p>
+                <strong>Id:</strong> @Model.Id
+            </p>
+
+            <a href="/Products"
+               class="btn btn-secondary">
+               Back
+            </a>
+
+        </div>
+
+    </div>
+
+</div>

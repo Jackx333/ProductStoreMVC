@@ -1,0 +1,129 @@
+
+@model List<ProductStoreMVC.Models.Product>
+
+<div class="container mt-4">
+
+    <h1 class="mb-4">Products</h1>
+
+    <form method="get" class="mb-4">
+
+        <div class="row align-items-end">
+
+            <div class="col-md-6">
+
+                <label class="form-label">
+                    Search Product
+                </label>
+
+                <input type="text"
+                       name="search"
+                       class="form-control"
+                       placeholder="Search by product name..."
+                       value="@Context.Request.Query["search"]" />
+
+            </div>
+
+            <div class="col-md-2">
+
+                <button type="submit"
+                        class="btn btn-dark w-100">
+                    Search
+                </button>
+
+            </div>
+
+            <div class="col-md-2">
+
+                <a asp-controller="Products"
+                   asp-action="Index"
+                   class="btn btn-secondary w-100">
+                    Show All
+                </a>
+
+            </div>
+
+        </div>
+
+    </form>
+
+    @if (User.IsInRole("Admin"))
+    {
+        <a asp-controller="Products"
+           asp-action="Create"
+           class="btn btn-success mb-4">
+            Add Product
+        </a>
+    }
+
+    <div class="row">
+
+        @foreach (var product in Model)
+        {
+            <div class="col-md-4 mb-4">
+
+                <div class="card h-100 shadow-sm">
+
+                    <img src="@product.Image"
+                         class="card-img-top"
+                         height="400"
+                         style="object-fit: cover;" />
+
+                    <div class="card-body d-flex flex-column">
+
+                        <h5 class="card-title">
+                            @product.ProductName
+                        </h5>
+
+                        <p class="card-text">
+                            @product.Description
+                        </p>
+
+                        <div class="mt-auto">
+
+                            <a asp-controller="Products"
+                               asp-action="Details"
+                               asp-route-id="@product.Id"
+                               class="btn btn-primary">
+                                Details
+                            </a>
+
+                            @if (User.IsInRole("Admin"))
+                            {
+                                <a asp-controller="Products"
+                                   asp-action="Edit"
+                                   asp-route-id="@product.Id"
+                                   class="btn btn-warning">
+                                    Edit
+                                </a>
+
+                                <a asp-controller="Products"
+                                   asp-action="Delete"
+                                   asp-route-id="@product.Id"
+                                   class="btn btn-danger">
+                                    Delete
+                                </a>
+                            }
+
+                            @if (User.Identity!.IsAuthenticated && !User.IsInRole("Admin"))
+                            {
+                                <a asp-controller="Cart"
+                                   asp-action="AddToCart"
+                                   asp-route-productId="@product.Id"
+                                   class="btn btn-success">
+                                    Add To Cart
+                                </a>
+                            }
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        }
+
+    </div>
+
+</div>
+

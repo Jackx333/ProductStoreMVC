@@ -1,0 +1,91 @@
+
+@model List<ProductStoreMVC.Models.CartItem>
+
+<div class="container mt-5">
+
+    <h1 class="mb-4">My Cart</h1>
+
+    @if (!Model.Any())
+    {
+        <div class="alert alert-warning">
+            Your cart is empty.
+        </div>
+    }
+    else
+    {
+        decimal grandTotal = 0;
+
+        <table class="table table-bordered table-striped align-middle">
+
+            <thead class="table-dark">
+
+                <tr>
+                    <th>Product</th>
+                    <th>Image</th>
+                    <th>Quantity</th>
+                    <th>Price</th>
+                    <th>Total</th>
+                    <th>Action</th>
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                @foreach (var item in Model)
+                {
+                    var total = item.Quantity * item.Product.Price;
+
+                    grandTotal += total;
+
+                    <tr>
+
+                        <td>
+                            @item.Product.ProductName
+                        </td>
+
+                        <td>
+                            <img src="@item.Product.Image"
+                                 width="100"
+                                 height="100"
+                                 style="object-fit: cover;" />
+                        </td>
+
+                        <td>
+                            @item.Quantity
+                        </td>
+
+                        <td>
+                            @item.Product.Price EGP
+                        </td>
+
+                        <td>
+                            @total EGP
+                        </td>
+
+                        <td>
+                            <a href="/Cart/Remove/@item.Id"
+                               class="btn btn-danger">
+                                Remove
+                            </a>
+                        </td>
+
+                    </tr>
+                }
+
+            </tbody>
+
+        </table>
+
+        <div class="text-end mt-4">
+
+            <h3>
+                Grand Total:
+                @grandTotal EGP
+            </h3>
+
+        </div>
+    }
+
+</div>
+

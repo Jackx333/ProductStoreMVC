@@ -1,0 +1,58 @@
+@model ProductStoreMVC.Models.Product
+
+<div class="container mt-5">
+
+    <div class="card p-4">
+
+        <h2>Add Product</h2>
+
+        <form method="post">
+
+            <div class="mb-3">
+
+                <label class="form-label">
+                    Product Name
+                </label>
+
+                <input asp-for="ProductName"
+                       class="form-control" />
+
+            </div>
+
+            <div class="mb-3">
+
+                <label class="form-label">
+                    Description
+                </label>
+
+                <input asp-for="Description"
+                       class="form-control" />
+
+            </div>
+
+            <div class="mb-3">
+
+                <label class="form-label">
+                    Image Path
+                </label>
+
+                <input asp-for="Image"
+                       class="form-control" />
+
+            </div>
+
+            <button type="submit"
+                    class="btn btn-success">
+                    Create
+            </button>
+
+            <a href="/Products"
+               class="btn btn-secondary">
+               Cancel
+            </a>
+
+        </form>
+
+    </div>
+
+</div>
