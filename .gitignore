@@ -1,0 +1,49 @@
+```gitignore id="z8x7cv"
+# Build folders
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+
+# VS Code
+.vscode/
+
+# Rider
+.idea/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Environment files
+.env
+
+# ASP.NET Core
+appsettings.Development.json
+
+# Entity Framework
+*.db
+
+# Node modules
+node_modules/
+
+# Publish output
+publish/
+
+# Temporary files
+tmp/
+temp/
+
+# NuGet packages
+*.nupkg
+
+# Visual Studio
+.vs/
+
+# OS generated files
+Thumbs.db
+```
